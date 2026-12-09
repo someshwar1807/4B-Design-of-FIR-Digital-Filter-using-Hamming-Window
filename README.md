@@ -9,51 +9,12 @@ PC installed with SCILAB.
 # PROGRAM: 
 
 
+
 # OUTPUT: 
+<img width="1600" height="1394" alt="image" src="https://github.com/user-attachments/assets/8e6f565c-f936-48ee-b4f2-0fc94f2c6d1b" />
 
 
 # RESULT: 
 
 Thus design of low pass FIR digital filter using-Hamming-Window waveforms were plotted and output was verified.
 
-# AIM 2: To perform DESIGN OF HIGH PASS FIR DIGITAL FILTERS using SCILAB.
-
-# APPARATUS REQUIRED: 
-PC installed with SCILAB. 
-
-# PROGRAM: 
-
-
-# OUTPUT: 
-
-
-# RESULT: 
-Thus design of HIGH pass FIR digital filter using-Hamming-Window waveforms were plotted and output was verified.
-
-# AIM 3: To perform DESIGN OF BAND PASS FIR DIGITAL FILTERS using SCILAB.
-
-# APPARATUS REQUIRED: 
-PC installed with SCILAB. 
-
-# PROGRAM: 
-
-
-# OUTPUT: 
-
-
-# RESULT: 
-Thus design of BAND pass FIR digital filter using-Hamming-Window waveforms were plotted and output was verified.
-
-# AIM 4: To perform DESIGN OF BAND STOP FIR DIGITAL FILTER using SCILAB.
-
-# APPARATUS REQUIRED: 
-PC installed with SCILAB. 
-
-# PROGRAM: 
-
-
-# OUTPUT: 
-
-
-# RESULT: 
-Thus design of BAND STOP FIR digital filter using-Hamming-Window waveforms were plotted and output was verified.
